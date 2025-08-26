@@ -1,0 +1,149 @@
+.favorites-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.favorites-popup {
+  background-color: white;
+  border-radius: 8px;
+  width: 80%;
+  max-width: 600px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  position: relative;
+}
+
+.favorites-popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.favorites-popup-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #666;
+}
+
+.close-button:hover {
+  color: #e11d48;
+}
+
+.empty-favorites {
+  text-align: center;
+  padding: 30px 0;
+  color: #666;
+}
+
+.favorites-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.favorite-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  transition: all 0.2s ease;
+}
+
+.favorite-item:hover {
+  background-color: #f0f0f0;
+  transform: translateY(-2px);
+}
+
+.favorite-info {
+  flex: 1;
+}
+
+.favorite-info h3 {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+}
+
+.favorite-price {
+  font-weight: bold;
+  color: #e11d48;
+  margin: 5px 0;
+}
+
+.favorite-details {
+  color: #666;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.favorite-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.add-to-cart-btn, .remove-favorite-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.add-to-cart-btn {
+  background-color: #4f46e5;
+  color: white;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #4338ca;
+}
+
+.remove-favorite-btn {
+  background-color: #f3f4f6;
+  color: #111;
+}
+
+.remove-favorite-btn:hover {
+  background-color: #e5e7eb;
+  color: #e11d48;
+}
+
+@media (max-width: 768px) {
+  .favorite-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .favorite-actions {
+    margin-top: 10px;
+    flex-direction: row;
+    width: 100%;
+  }
+  
+  .add-to-cart-btn, .remove-favorite-btn {
+    flex: 1;
+  }
+}
